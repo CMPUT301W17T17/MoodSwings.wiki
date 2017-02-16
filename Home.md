@@ -12,7 +12,7 @@
 -Mood history
 -Create unique usernames for user
 
-##### PROJECT PART 5
+###### PROJECT PART 5
 -Implement follower capability
 -Geolocation features
 -Attach current mood to location
