@@ -38,4 +38,4 @@ The current location of the User which can optionally be attached to a Mood Trig
 ### User
 A person that has downloaded the app and been assigned a username.
 ### User Profile
-An identity for a user that can be uniquely referenced by a username.
+An identity for a user that can be uniquely referenced by a username, which can also include a photo.
