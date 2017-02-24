@@ -14,5 +14,17 @@ Details:
 - Selecting a mood event will bring up that event's Mood Event Details screen (pop up)
 
 
+**Mood Event Details**
+
+![](https://github.com/hobiehobie/SendMoods_use_cases/blob/master/16776879_10212534816824178_1252474676_o.png)
+
+Details:
+- Whenever a mood event is selected, the user may view the details of this event in a pop up
+- The icon in the top left corner shows the emotional state of the mood
+- The colour of the pop up reflects the emotional state
+- The pop up will show all of the saved details including date, reason, situation, attached photo, attached location
+- There will be buttons to Edit or Delete the mood event
+- User can select outside of the pop up to return to the previous screen that they were viewing
+
 
 
