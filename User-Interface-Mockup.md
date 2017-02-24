@@ -26,8 +26,14 @@ Details:
 ![](https://github.com/kohvish/SendMoods_use_cases/blob/master/Add_mood.png)
 
 Details:
-- When the user clicks on "add mood" button. The app will take the user to this screen.
+- When the user clicks on "add mood / +" button. The app will take the user to this screen.
 - The user notes the location, date, time and other situational details that will help the user recall this specific event in the future.
+
+**Attach location to event**
+![](https://github.com/kohvish/SendMoods_use_cases/blob/master/map.png)
+
+Details:
+- User can attach the location of the event to "mood" that they are adding.
 
 
 **Mood Event Details**
