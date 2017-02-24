@@ -30,6 +30,8 @@ Details:
 - The user notes the location, date, time and other situational details that will help the user recall this specific event in the future.
 
 **Attach location to event**
+
+
 ![](https://github.com/kohvish/SendMoods_use_cases/blob/master/map.png)
 
 Details:
