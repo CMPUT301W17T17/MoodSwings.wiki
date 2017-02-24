@@ -22,6 +22,7 @@ Details:
 - Selecting a mood event will bring up that event's Mood Event Details screen (pop up)
 
 **Add Mood Event**
+
 ![](https://github.com/kohvish/SendMoods_use_cases/blob/master/Add_mood.png)
 
 Details:
