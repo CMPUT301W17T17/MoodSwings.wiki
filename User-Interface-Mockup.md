@@ -1,6 +1,10 @@
 Rough mockups of user interfaces. 
 These user interfaces are in the process of evolving and developing and will be updated to reflect what is implemented in the application as often as possible. Some details end with a question mark indicating ambiguities to be discussed within the developing team and/or with the client.
+**Username Screen**
+![](https://github.com/kohvish/SendMoods_use_cases/blob/master/username.png)
 
+- The user will choose a unique username when the app loads for the first time. 
+- Unique username will allow the app to track users separately and also link their account to the correct data such as mood history, followers etc.
 
 **Mood History**
 
