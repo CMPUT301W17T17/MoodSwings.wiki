@@ -3,4 +3,4 @@ The sequence of events below shows a how a new user will interact with the app f
 
 
 
-![](https://github.com/CMPUT301W17T17/MoodSwings/blob/master/Screen%20Shot%202017-02-17%20at%203.16.29%20PM.png)
+![](https://github.com/kohvish/Storyboard/blob/master/Screen%20Shot%202017-03-04%20at%203.57.28%20PM.png)
