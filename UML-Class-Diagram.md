@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W17T17/MoodSwings/blob/jamaledd/UML/SendMoodsUML.png)
+https://github.com/CMPUT301W17T17/MoodSwings/blob/master/UML/SendMoodsUML.png
