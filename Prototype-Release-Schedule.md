@@ -19,3 +19,4 @@
 -Map of mood events from follower list with username  (that have locations, relies on follower capability being stable)   -Use Case 9-  
 -Map of most recent mood event from everyone in a 5km radius (relies on geolocation implementation)  -Use Case 10-  
 -Offline sync when reconnected (should save information to a file and prompt for a refresh when re-connected)  US 07.01.01
+-Tutorial app interactivity walkthrough
