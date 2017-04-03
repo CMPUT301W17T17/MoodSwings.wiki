@@ -8,7 +8,7 @@
  
 
 
-### Project Part 5-Geolocation features (dependent on follower/following database connectivity)  
+### Project Part 5
 -Attach current mood to location (will be covered in mood event creation but needs to be stored properly here)  -part of Use Case 3, 4, 5- US 06.01.01   
 -Map of mood events from history (that have locations, relies on mood history being stable) -Use Case 9- US 06.02.01   
 
