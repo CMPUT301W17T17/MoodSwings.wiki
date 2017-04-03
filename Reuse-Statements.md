@@ -5,7 +5,8 @@
 - Text filter provided by android_dev from stackoverflow.com
 
 
-- Note: elastic search methods are inside of   
+- Note: elastic search work can be seen inside of elasticfantastic branch not master
+   
 - JestDroid
      - [Apache License](http://www.apache.org/licenses/LICENSE-2.0)
      - [JestDroid README](https://github.com/searchbox-io/Jest/blob/master/jest-droid/README.md)
