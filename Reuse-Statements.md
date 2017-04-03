@@ -4,9 +4,13 @@
 
 - Text filter provided by android_dev from stackoverflow.com
 
+
+- Note: elastic search methods are inside of   
 - JestDroid
      - [Apache License](http://www.apache.org/licenses/LICENSE-2.0)
      - [JestDroid README](https://github.com/searchbox-io/Jest/blob/master/jest-droid/README.md)
+     - Used in ElasticSearchController class to connect to the client to execute elastic queries
+
 
 - ElasticSearch
      - [Apache License 2.0](https://github.com/elastic/elasticsearch/blob/master/LICENSE.txt)
